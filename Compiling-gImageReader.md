@@ -33,7 +33,7 @@ If you would like to compile gImageReader from source, follow these steps:
 
   where `<type>` is either `gtk`, `qt5`, `qt4`. The `qt4` interface is only recommended if your distribution does not provide Qt5 >= 5.5.0 (Qt5 < 5.5.0 suffer from [QTBUG-43562](https://bugreports.qt.io/browse/QTBUG-43562) which causes gImageReader to crash).
   
-  Other standard cmake configuration options (such as `CMAKE_INSTALL_PREFIX`) can also be specified, type `ccmake ..` inside the `build` folder to start the cmake configuration editor which lists all available configuration options).
+  Other standard cmake configuration options (such as `CMAKE_INSTALL_PREFIX`) can also be specified, type `ccmake ..` inside the `build` folder to start the cmake configuration editor which lists all available configuration options.
 
 4. Compilation: from within the created `build` directory, type
 
