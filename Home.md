@@ -1,1 +1,3 @@
-Welcome to the gImageReader wiki!
+## Index
+### [Compiling gImageReader](https://github.com/manisandro/gImageReader/wiki/Compiling-gImageReader)
+### [FAQ](https://github.com/manisandro/gImageReader/wiki/FAQ)
