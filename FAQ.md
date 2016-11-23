@@ -11,7 +11,7 @@ You can see the paths in the gImageReader preferences dialog. In particular, the
 
 ## Automatic download of spelling dictionaries / (un)installation of tesseract language definitions fails
 * On Windows, if you don't have writing permissions to the location where gImageReader is installed, you can selected user-local paths in the preferences dialog. gImageReader will then store these files below your home folder.
-* On Linux, (un)installation to/from system-wide folders only works if you have PackageKit installed. Alternatively, you may install the corresponding packages directly via the distributions package management tools. Or you can select user-local paths in the preferences dialog, and gImageReader will store the files below your home folder, without using any package management tool.
+* On Linux, (un)installation to/from system-wide folders only works if you have PackageKit installed. Alternatively, you may manage the corresponding packages directly via the distributions package management tools. Or you can select user-local paths in the preferences dialog, and gImageReader will store the files below your home folder, without using any package management tool.
 
 ## Only a limited number of image formats can be opened (Linux)
 The available image formats depend on which Qt image format plugins are installed on the system. If you are using gImageReader compiled against Qt5, make sure the Qt5 image plugins package is installed (on Debian/Ubuntu it's called `qt5-image-formats-plugins`, on Fedora `qt5-qtimageformats`).
