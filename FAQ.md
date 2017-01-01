@@ -6,6 +6,9 @@ On Windows, gImageReader uses TWAIN for communicating with scanners. gImageReade
 1. **There is no TWAIN driver installed for the scanner:** TWAIN drivers should be installed in `C:\WINDOWS\twain_32` or `C:\WINDOWS\twain_64`. Check these locations whether there are any drivers related to your scanner, resp. check the manufacturers website whether they offer a TWAIN driver for download.
 2. **TWAIN driver architecture mismatch:** If your scanner ships a 32bit TWAIN driver (i.e. installed in `C:\WINDOWS\twain_32`), then you'll need to use the 32bit (aka i686) version of gImageReader. If your scanner ships a 64bit TWAIN driver, you'll need to use the 64bit (aka x86_64) version of gImageReader.
 
+## The application crashes on subsequent scans (Linux)
+There is a bug in certain SANE scanner drivers which causes gImageReader to crash when a second page is scanned. This problem has been reported [upstream](https://alioth.debian.org/tracker/index.php?func=detail&aid=315491&group_id=30186&atid=410366) and a patch suggested. If you are affected by this issue, you'll need to either recompile sane-backends from source with the patch applied or ask your distribution to include this patch.
+
 ## Where are the tesseract language definitions and spelling dictionaries stored?
 You can see the paths in the gImageReader preferences dialog. In particular, the paths depend on whether you have selected system-wide or user-local paths in the preferences dialog.
 
@@ -15,3 +18,6 @@ You can see the paths in the gImageReader preferences dialog. In particular, the
 
 ## Only a limited number of image formats can be opened (Linux)
 The available image formats depend on which Qt image format plugins are installed on the system. If you are using gImageReader compiled against Qt5, make sure the Qt5 image plugins package is installed (on Debian/Ubuntu it's called `qt5-image-formats-plugins`, on Fedora `qt5-qtimageformats`).
+
+## Certain characters are incorrectly encoded in the text output
+If you are using the Qt5 interface of gImageReader, you can choose in the program options whether the text output is encoded using system encoding or UTF-8. Default is system encoding.
