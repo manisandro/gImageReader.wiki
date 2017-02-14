@@ -23,7 +23,7 @@ If you would like to compile gImageReader from source, follow these steps:
 
   For Debian based systems, the specific package names are those listed as `Build-Depends`in the [package control file](https://github.com/manisandro/gImageReader/blob/master/packaging/debian/control).
 
-  For Fedora based systems, the specific package names are those listed as `BuildRequires` in the [package spec file](https://github.com/manisandro/gImageReader/blob/master/packaging/gimagereader.spec.in)
+  For Fedora based systems, the specific package names are those listed as `BuildRequires` in the [package spec file](https://github.com/manisandro/gImageReader/blob/master/packaging/gimagereader.spec.in).
 
 3. Configure the build: from within the extracted source tarball or git clone folder, type
 
