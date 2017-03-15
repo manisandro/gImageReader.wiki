@@ -21,3 +21,13 @@ The available image formats depend on which Qt image format plugins are installe
 
 ## Certain characters are incorrectly encoded in the text output
 If you are using the Qt5 interface of gImageReader, you can choose in the program options whether the text output is encoded using system encoding or UTF-8. Default is system encoding.
+
+## Do I need to install tesseract separately? (Windows)
+No, the gImageReader Windows installer bundles the necessary tesseract files. If you want to install tesseract separately for other uses you can clearly do so, but it has no effect on gImageReader.
+
+## How do I install tesseract language definitions?
+The easiest way is by using the integrated tessdata manager: from the language selection menu, select `Manage languages...` and select the languages you need. You can also install the languages manually, as described in the manual (Help entry in the application menu).
+
+## What is the difference between tesseract language definitions and spelling dictionaries?
+The tesseract language definition is used by tesseract (the OCR engine) for the actual recognition.
+The spelling dictionary is used for spell-checking the recognized text in the output pane.
