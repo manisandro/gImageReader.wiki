@@ -31,3 +31,8 @@ The easiest way is by using the integrated tessdata manager: from the language s
 ## What is the difference between tesseract language definitions and spelling dictionaries?
 The tesseract language definition is used by tesseract (the OCR engine) for the actual recognition.
 The spelling dictionary is used for spell-checking the recognized text in the output pane.
+
+## What's the meaning of the number in the resolution spinbox (advanced image controls)?
+- For PDF sources, it specifies with how many dots per inch (DPI) the PDF is rendered to the image on which recognition is performed. For PDF sources, gImageReader defaults to 300 (i.e. 300 dpi).
+- For non-PDF sources (so images like JPG, PNG, TIFF, etc), it represents the scaling factor to apply to the image on which recognition is performed. So 100 means 100%, i.e. the original size. 50 means 50%, i.e. half the size. And so on. For non-PDF sources, gImageReader defaults to 100 (i.e. 100%)
+  * *It is true that many image formats (TIFF, JPG, PNG, BMP to list a few) actually support specifying the dpi in the metadata, but few images actually store the physically correct dpi, but rather just the screen dpi (say 72 or 96), or don't store anything at all. The current behaviour means that, by default, one is recognizing the input-image as-is (i.e. at 100% scale), whereas if gImageReader tried to interpret the dpi in the metadata, chances are that you'll end with a factor 4x upscaled image (image metadata says dpi=72, gImageReader defaults to 300dpi => input image is upscaled 4.16x), which might result in excessive ram usage. Say a 2100 × 2970 px (24MB in RAM) image with a bogous dpi of 72, at dpi=300 is rendered at 8736x12355 (411 MB in RAM).*
