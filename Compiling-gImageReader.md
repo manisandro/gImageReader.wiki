@@ -7,6 +7,7 @@ If you would like to compile gImageReader from source, follow these steps:
  - tesseract (>=3.03.00, recommended 3.04.00 or newer)
  - sane
  - podofo
+ - libjpeg
  - [Gtk] gtkmm
  - [Gtk] gtkspellmm (>=3.0.5)
  - [Gtk] gtksourceviewmm
