@@ -56,21 +56,22 @@ If you would like to compile gImageReader from source, follow these steps:
           ./gimagereader-gtk
 
 **Windows**
+
 The easiest way to compile gImageReader for Windows is by using the provided [Docker image](https://github.com/manisandro/gImageReader/blob/master/packaging/win32/Dockerfile), performing the following steps from the root directory of the gImageReader source tree:
 
 1. Build the image (only required once resp. periodically to update it):
 
-    docker build -t gimagereader_buildenv packaging/win32
+       docker build -t gimagereader_buildenv packaging/win32
 
 2. Compile gImageReader and build the installers:
 
   * 32-bit build:
 
-      docker run -v $PWD:/workspace gimagereader_buildenv packaging/win32/makeinstaller.sh i686 qt5
+        docker run -v $PWD:/workspace gimagereader_buildenv packaging/win32/makeinstaller.sh i686 qt5
 
   * 64-bit build:
 
-      docker run -v $PWD:/workspace gimagereader_buildenv packaging/win32/makeinstaller.sh x86_64 qt5
+        docker run -v $PWD:/workspace gimagereader_buildenv packaging/win32/makeinstaller.sh x86_64 qt5
 
 3. The built installers can then be found inside the build trees:
 
