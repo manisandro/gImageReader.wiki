@@ -56,14 +56,23 @@ If you would like to compile gImageReader from source, follow these steps:
           ./gimagereader-gtk
 
 **Windows**
+The easiest way to compile gImageReader for Windows is by using the provided [Docker image](https://github.com/manisandro/gImageReader/blob/master/packaging/win32/Dockerfile), performing the following steps from the root directory of the gImageReader source tree:
 
-Official Windows builds are cross-compiled from Fedora using its MinGW environment, which contains all required dependencies. Compilation on Windows itself has never been attempted by the author, and likely requires several dependencies to be compiled from source before even getting to compile gImageReader. Compilation from other distributions providing a reasonably complete MinGW environment might also work, though likely some build dependencies will need to be compiled first.
+1. Build the image (only required once resp. periodically to update it):
 
-**Cross-compiling Windows builds from Fedora**
+    docker build -t gimagereader_buildenv packaging/win32
 
-1. Install all needed dependency packages, in particular `mingw{32,64}-gcc-c++, mingw32-nsis, mingw{32,64}-twaindsm` (latter is available from [this COPR repository](https://copr.fedorainfracloud.org/coprs/smani/mingw-extras/)) and the mingw variant of the dependencies listed in the [package spec file](https://github.com/manisandro/gImageReader/blob/master/packaging/gimagereader.spec.in) (for example `gtkmm30-devel` -> `mingw{32,64}-gtkmm30`). If you intend to build for 32-bit Windows, you'll need the `ming32-*` packages, for 64-bit Windows you'll need the `mingw64-*` packages.
-2. Change directory to `packaging/win32` and run the build script [`makeinstaller.sh`](https://github.com/manisandro/gImageReader/blob/master/packaging/win32/makeinstaller.sh) which performs the compilation and generates the installers (this script is written specifically for usage with Fedora's MinGW toolchain, so it may need tweaking when used in other distros). The script takes two optional arguments: the target architecture and the desired interface type, for example
+2. Compile gImageReader and build the installers:
 
-        ./makeinstaller.sh i686 qt5
+  * 32-bit build:
 
-will produce an installer for the Qt5 interface compiled for 32-bit Windows. For 64-bit Windows, use `x86_64` instead of `i686`.
+      docker run -v $PWD:/workspace gimagereader_buildenv packaging/win32/makeinstaller.sh i686 qt5
+
+  * 64-bit build:
+
+      docker run -v $PWD:/workspace gimagereader_buildenv packaging/win32/makeinstaller.sh x86_64 qt5
+
+3. The built installers can then be found inside the build trees:
+
+  * 32-bit build: `build/mingw32-qt5/gImageReader_$VERSION_qt5_i686.exe`
+  * 64-bit build: `build/mingw64-qt5/gImageReader_$VERSION_qt5_x86_64.exe`
