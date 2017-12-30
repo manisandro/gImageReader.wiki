@@ -50,13 +50,9 @@ If you would like to compile gImageReader from source, follow these steps:
 
             ./gimagereader-qt5 # or ./gimagereader-qt4
 
-   * For the `Gtk` variant, one needs to locally compile the settings schema and then add the path to the local glib schemas to `XDG_DATA_DIRS` before running the application:
+   * For the `Gtk` variant, one needs to ensure the path to the local glib schemas is added to `XDG_DATA_DIRS` when running the application:
 
-            cd <topsourcedir>
-            ./compileSchemas.sh <builddir>
-            cd <builddir>
-            export XDG_DATA_DIRS=$PWD:$XDG_DATA_DIRS
-            ./gimagereader-gtk
+            XDG_DATA_DIRS=$PWD:$XDG_DATA_DIRS ./gimagereader-gtk
 
 **Windows**
 
