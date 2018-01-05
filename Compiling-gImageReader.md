@@ -19,9 +19,11 @@ If you would like to compile gImageReader from source, follow these steps:
    - [Qt5] qt5-qtbase
    - [Qt5] qtspell-qt5
    - [Qt5] poppler-qt5
+   - [Qt5] quazip-qt5
    - [Qt4] qt4
    - [Qt4] qtspell-qt4
    - [Qt4] poppler-qt4
+   - [Qt4] quazip-qt4
 
    For Debian based systems, the specific package names are those listed as `Build-Depends`in the [package control file](https://github.com/manisandro/gImageReader/blob/master/packaging/debian/control).
 
