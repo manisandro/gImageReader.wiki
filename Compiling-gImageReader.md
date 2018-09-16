@@ -9,6 +9,7 @@ If you would like to compile gImageReader from source, follow these steps:
    - podofo
    - libjpeg
    - djvulibre
+   - intltool
    - [Gtk] gtkmm
    - [Gtk] gtkspellmm (>=3.0.5)
    - [Gtk] gtksourceviewmm
