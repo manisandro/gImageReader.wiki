@@ -3,6 +3,8 @@
 ## The application does not start
 You might have outdated tesseract tessdatas either in the system-wide or user-local folders which cause tesseract to abort. Try deleting or moving these files out of the way.
 
+If you self-compiled the application or have installed the package from a repository of a Linux distribution, it may also be that tesseract has been updated compared to the version gImageReader was compiled against. Tesseract does not always update the library version when the library changes in an incompatible way, so it is easy to miss such incompatibilities which can lead to applications loading the tesseract library, such as gImageReader, to silently crash. In this case, try recompiling gImageReader against the currently used version of tesseract, or ask your distributors package maintainer to rebuild the package.
+
 ## My scanner is not detected (Windows)
 On Windows, gImageReader uses TWAIN for communicating with scanners. gImageReader implements the TWAIN 2.2 specification, and supports both TWAIN 1.x and TWAIN 2.x data sources (drivers). Typically, there are two main causes which leads to a scanner not being recognized under Windows:
 
@@ -18,6 +20,10 @@ You can see the paths in the gImageReader preferences dialog. In particular, the
 ## Automatic download of spelling dictionaries / (un)installation of tesseract language definitions fails
 * On Windows, if you don't have writing permissions to the location where gImageReader is installed, you can selected user-local paths in the preferences dialog. gImageReader will then store these files below your home folder.
 * On Linux, (un)installation to/from system-wide folders only works if you have PackageKit installed. Alternatively, you may manage the corresponding packages directly via the distribution's package management tools. Or you can select user-local paths in the preferences dialog, and gImageReader will store the files below your home folder, without using any package management tool.
+
+## Manually downloaded tessdata files are not detected by gImageReader
+Make sure you've downloaded the actual traineedata file from the github tessdata page, as illustrated below:
+![](https://github.com/manisandro/gImageReader/blob/gh-pages/tessdata.png)
 
 ## Only a limited number of image formats can be opened (Linux)
 The available image formats depend on which Qt image format plugins are installed on the system. If you are using gImageReader compiled against Qt5, make sure the Qt5 image plugins package is installed (on Debian/Ubuntu it's called `qt5-image-formats-plugins`, on Fedora `qt5-qtimageformats`).
