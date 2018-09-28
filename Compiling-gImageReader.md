@@ -78,6 +78,14 @@ The easiest way to compile gImageReader for Windows is by using the provided [Do
 
          docker run -v $PWD:/workspace gimagereader_buildenv packaging/win32/makeinstaller.sh x86_64 qt5
 
+   * *Note*: If the build fails with errors such as
+
+         RCC: Error in '/workspace/qt/data/gimagereader.qrc': Cannot find file '../../data/icons/angle.png'
+
+     try running `docker` with `--security-opt seccomp:unconfined`, i.e.
+
+         docker run --security-opt seccomp:unconfined -v $PWD:/workspace gimagereader_buildenv packaging/win32/makeinstaller.sh x86_64 qt5
+
 3. The built installers can then be found inside the build trees:
 
    * 32-bit build: `build/mingw32-qt5/gImageReader_$VERSION_qt5_i686.exe`
