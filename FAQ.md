@@ -12,7 +12,7 @@ On Windows, gImageReader uses TWAIN for communicating with scanners. gImageReade
 2. **TWAIN driver architecture mismatch:** If your scanner ships a 32bit TWAIN driver (i.e. installed in `C:\WINDOWS\twain_32`), then you'll need to use the 32bit (aka i686) version of gImageReader. If your scanner ships a 64bit TWAIN driver, you'll need to use the 64bit (aka x86_64) version of gImageReader.
 
 ## The application crashes on subsequent scans (Linux)
-There is a bug in certain SANE scanner drivers which causes gImageReader to crash when a second page is scanned. This problem has been reported [upstream](https://alioth.debian.org/tracker/index.php?func=detail&aid=315491&group_id=30186&atid=410366) and a patch suggested. If you are affected by this issue, you'll need to either recompile sane-backends from source with the patch applied or ask your distribution to include this patch.
+There is a bug in certain versions of SANE scanner drivers which causes gImageReader to crash when a second page is scanned. If you are affected by this issue, try using the latest sane-backends.
 
 ## Where are the tesseract language definitions and spelling dictionaries stored?
 You can see the paths in the gImageReader preferences dialog. In particular, the paths depend on whether you have selected system-wide or user-local paths in the preferences dialog.
@@ -22,7 +22,7 @@ You can see the paths in the gImageReader preferences dialog. In particular, the
 * On Linux, (un)installation to/from system-wide folders only works if you have PackageKit installed. Alternatively, you may manage the corresponding packages directly via the distribution's package management tools. Or you can select user-local paths in the preferences dialog, and gImageReader will store the files below your home folder, without using any package management tool.
 
 ## Manually downloaded tessdata files are not detected by gImageReader
-Make sure you've downloaded the actual traineedata file from the github tessdata page, as illustrated below:
+Make sure you've downloaded the actual trainedata file from the github tessdata page, as illustrated below:
 ![](https://github.com/manisandro/gImageReader/blob/gh-pages/tessdata.png)
 
 ## Only a limited number of image formats can be opened (Linux)
