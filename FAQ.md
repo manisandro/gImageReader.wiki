@@ -22,7 +22,7 @@ You can see the paths in the gImageReader preferences dialog. In particular, the
 * On Linux, (un)installation to/from system-wide folders only works if you have PackageKit installed. Alternatively, you may manage the corresponding packages directly via the distribution's package management tools. Or you can select user-local paths in the preferences dialog, and gImageReader will store the files below your home folder, without using any package management tool.
 
 ## Manually downloaded tessdata files are not detected by gImageReader
-Make sure you've downloaded the actual trainedata file from the github tessdata page, as illustrated below:
+Make sure you've downloaded the actual traineddata file from the github tessdata page, as illustrated below:
 ![](https://github.com/manisandro/gImageReader/blob/gh-pages/tessdata.png)
 
 ## Only a limited number of image formats can be opened (Linux)
