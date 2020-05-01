@@ -5,6 +5,23 @@ You might have outdated tesseract tessdatas either in the system-wide or user-lo
 
 If you self-compiled the application or have installed the package from a repository of a Linux distribution, it may also be that tesseract has been updated compared to the version gImageReader was compiled against. Tesseract does not always update the library version when the library changes in an incompatible way, so it is easy to miss such incompatibilities which can lead to applications loading the tesseract library, such as gImageReader, to silently crash. In this case, try recompiling gImageReader against the currently used version of tesseract, or ask your distributors package maintainer to rebuild the package.
 
+Another frequent cause is when using non-english locales with gimagereader < 3.3.1: tesseract reads its parameters with `sscanf` (see [here](https://github.com/tesseract-ocr/tesseract/issues/1010)), which respects the system locale, but the parameters it reads are always in C locale. This will result in a crash similar to
+
+    [...]
+    #4  0xb7c4e276 in ERRCODE::error(char const*, TessErrorLogCode, char const*, ...) const () from /usr/lib/i386-linux-gnu/libtesseract.so.4
+    #5  0xb7c4e454 in err_exit() () from /usr/lib/i386-linux-gnu/libtesseract.so.4
+    #6  0xb7c409cf in DoError(int, char const*) () from /usr/lib/i386-linux-gnu/libtesseract.so.4
+    #7  0xb7b90ebd in ReadParamDesc(tesseract::TFile*, unsigned short) () from /usr/lib/i386-linux-gnu/libtesseract.so.4
+    #8  0xb7ba5564 in tesseract::Classify::ReadNormProtos(tesseract::TFile*) () from /usr/lib/i386-linux-gnu/libtesseract.so.4
+    #9  0xb7b888fb in tesseract::Classify::InitAdaptiveClassifier(tesseract::TessdataManager*) () from /usr/lib/i386-linux-gnu/libtesseract.so.4
+    [...]
+
+The workaround is to invoke gImageReader like overriding the numeric locale, i.e.:
+
+    LC_NUMERIC=C gimagereader-gtk
+
+gImageReader >= 3.3.1 internally overrides the locale when initializing tesseract.
+
 ## My scanner is not detected (Windows)
 On Windows, gImageReader uses TWAIN for communicating with scanners. gImageReader implements the TWAIN 2.2 specification, and supports both TWAIN 1.x and TWAIN 2.x data sources (drivers). Typically, there are two main causes which leads to a scanner not being recognized under Windows:
 
