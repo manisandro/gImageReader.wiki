@@ -12,4 +12,4 @@ Another option for PDF output is **LaTeX** or **ConTeXT** and the [CTAN/markdown
 
 Yet another option is [RStudio Desktop](https://posit.co/downloads/). This IDE has a nice addon called [bookdown](https://pkgs.rstudio.com/bookdown/) and allows you to export Markdown and r-markdown to pdf/epub.
 
-Epub is mostly html/css code, if you export your OCR Markdown text to epub, you can also use [Sigil](https://sigil-ebook.com/sigil/) to fine tune your epub, like ToC, CSS and so on.
+Epub is mostly html/css code, if you export your OCR Markdown text to epub, you can use [Sigil](https://sigil-ebook.com/sigil/) to fine tune your epub, like cover picture, ToC, CSS and so on.
