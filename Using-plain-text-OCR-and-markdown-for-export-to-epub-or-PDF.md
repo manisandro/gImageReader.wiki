@@ -4,8 +4,8 @@ I use these workflows in Linux, so Windows users may have to adapt a bit.
 
 One option for pdf/epub conversion is using **pandoc**. Here are some examples:
 
-https://jdhao.github.io/2019/05/30/markdown2pdf_pandoc/
-https://learnbyexample.github.io/customizing-pandoc/
+https://jdhao.github.io/2019/05/30/markdown2pdf_pandoc/  
+https://learnbyexample.github.io/customizing-pandoc/  
 https://keleshev.com/my-book-writing-setup/
 
 Another option for PDF output is to use **LaTeX** or **ConTeXT **and the CTAN/markdown package: https://www.ctan.org/pkg/markdown
