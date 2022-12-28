@@ -8,7 +8,7 @@ https://jdhao.github.io/2019/05/30/markdown2pdf_pandoc/
 https://learnbyexample.github.io/customizing-pandoc/  
 https://keleshev.com/my-book-writing-setup/
 
-Another option for PDF output is to use **LaTeX** or **ConTeXT **and the CTAN/markdown package: https://www.ctan.org/pkg/markdown.  
+Another option for PDF output is to use **LaTeX** or **ConTeXT** and the CTAN/markdown package: https://www.ctan.org/pkg/markdown.  
 With this, you can either embed markdown syntax in your latex files, or embed .md files itself. I don't recommend LaTeX or ConTeXT for epub exporting.
 
 Yet another option is to use **RStudio Dekstop**: https://posit.co/downloads/.  
