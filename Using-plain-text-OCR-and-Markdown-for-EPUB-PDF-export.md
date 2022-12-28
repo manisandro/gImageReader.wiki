@@ -1,4 +1,4 @@
-I have seen a feature request in the issues page for exporting to epub. This can be done quite easy using the Markdown format, it is very easy to learn and does not involve much coding Here is a [cheat sheet](https://www.markdownguide.org/cheat-sheet).
+I have seen a feature request in the issues page for exporting to epub. This can be done quite easy using the Markdown format, it is very easy to learn and does not involve much coding. Here is a [cheat sheet](https://www.markdownguide.org/cheat-sheet).
 
 I use these workflows in Linux, so Windows users may have to adapt a bit.
 
