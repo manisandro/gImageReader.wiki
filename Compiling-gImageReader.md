@@ -3,7 +3,7 @@ If you would like to compile gImageReader from source, follow these steps:
 **Linux (various distributions)**
 
 1. Make sure you have `cmake` and a C++ compiler supporting `C++11` installed.
-2. Install the development packages of the following required build dependencies ([Gtk], [Qt5] and [Qt4] indicate dependencies required for compiling the respective gImageReader interface):
+2. Install the development packages of the following required build dependencies ([Gtk], [Qt5] and [Qt6] indicate dependencies required for compiling the respective gImageReader interface):
    - tesseract (>=3.03.00, recommended 3.04.00 or newer)
    - sane
    - podofo
@@ -24,10 +24,10 @@ If you would like to compile gImageReader from source, follow these steps:
    - [Qt5] qtspell-qt5
    - [Qt5] poppler-qt5
    - [Qt5] quazip-qt5
-   - [Qt4] qt4
-   - [Qt4] qtspell-qt4
-   - [Qt4] poppler-qt4
-   - [Qt4] quazip-qt4
+   - [Qt6] qt6
+   - [Qt6] qtspell-qt6
+   - [Qt6] poppler-qt6
+   - [Qt6] quazip-qt6
 
    For Debian based systems, the specific package names are those listed as `Build-Depends`in the [package control file](https://github.com/manisandro/gImageReader/blob/master/packaging/debian/control).
 
@@ -39,7 +39,7 @@ If you would like to compile gImageReader from source, follow these steps:
         $ cd build
         $ cmake -DINTERFACE_TYPE=<type> ..
 
-   where `<type>` is either `gtk`, `qt5`, `qt4`. The `qt4` interface is only recommended if your distribution does not provide Qt5 >= 5.5.0 (Qt5 < 5.5.0 suffer from [QTBUG-43562](https://bugreports.qt.io/browse/QTBUG-43562) which causes gImageReader to crash).
+   where `<type>` is either `gtk`, `qt5`, `qt6`.
   
    Other standard cmake configuration options (such as `CMAKE_INSTALL_PREFIX`) can also be specified, type `ccmake ..` inside the `build` folder to start the cmake configuration editor which lists all available configuration options.
 
@@ -52,9 +52,9 @@ If you would like to compile gImageReader from source, follow these steps:
         make install
 
 6. Alternatively to installing the application with `make install`, it can also be run from within the `build` directory.
-   * For the `Qt4` and `Qt5` variants, it is sufficient to type from within the `build` directory
+   * For the `Qt5` and `Qt6` variants, it is sufficient to type from within the `build` directory
 
-            ./gimagereader-qt5 # or ./gimagereader-qt4
+            ./gimagereader-qt5 # or ./gimagereader-qt6
 
    * For the `Gtk` variant, one needs to ensure the path to the local glib schemas is added to `XDG_DATA_DIRS` when running the application:
 
