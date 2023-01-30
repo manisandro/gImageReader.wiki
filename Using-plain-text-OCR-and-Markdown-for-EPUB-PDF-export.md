@@ -2,7 +2,7 @@ I have seen a feature request in the issues page for exporting to epub. This can
 
 I use these workflows in Linux, so Windows users may have to adapt a bit.
 
-### [Pandoc](https://pandoc.org/).
+* ### [Pandoc](https://pandoc.org/).
 
 Here are some examples:
 
