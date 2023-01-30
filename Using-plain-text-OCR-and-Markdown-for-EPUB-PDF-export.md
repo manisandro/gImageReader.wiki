@@ -20,4 +20,6 @@ This IDE has a nice addon called [bookdown](https://pkgs.rstudio.com/bookdown/) 
 
 * ### [Quarto](https://quarto.org/)
 
-ePub is mostly HTML/CSS code, if you export your OCR Markdown text to Ppub, you can use [Sigil](https://sigil-ebook.com/sigil/) to fine tune your ePub, like cover picture, ToC, CSS etc.
+* ### ePub fine tuning
+
+The ePub format is mostly HTML/CSS code, if you export your OCR Markdown text to Ppub, you can use [Sigil](https://sigil-ebook.com/sigil/) to edit your ePub, like cover picture, ToC, CSS etc.
