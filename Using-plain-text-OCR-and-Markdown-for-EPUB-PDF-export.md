@@ -14,9 +14,9 @@ https://keleshev.com/my-book-writing-setup/
 
 [CTAN/markdown package](https://www.ctan.org/pkg/markdown). With this, you can either embed Markdown syntax in your latex files, or embed .md files themself. I don't recommend LaTeX or ConTeXT for ePub exporting.
 
-* ### [RStudio Desktop](https://posit.co/downloads/). 
+* ### [RStudio Desktop](https://posit.co/downloads/) 
 
-This IDE has a nice addon called [bookdown](https://pkgs.rstudio.com/bookdown/) and allows you to export Markdown and r-markdown to pdf/epub.
+This IDE has a nice addon called [bookdown](https://pkgs.rstudio.com/bookdown/) and allows you to export Markdown and r-markdown to PDF/ePub.
 
 * ### [Quarto](https://quarto.org/)
 
