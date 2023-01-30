@@ -2,7 +2,7 @@ I have seen a feature request in the issues page for exporting to epub. This can
 
 I use these workflows in Linux, so Windows users may have to adapt a bit.
 
-* ### [Pandoc](https://pandoc.org/).
+* ### [Pandoc](https://pandoc.org/)
 
 Here are some examples:
 
@@ -18,6 +18,6 @@ https://keleshev.com/my-book-writing-setup/
 
 This IDE has a nice addon called [bookdown](https://pkgs.rstudio.com/bookdown/) and allows you to export Markdown and r-markdown to pdf/epub.
 
-* ## [Quarto](https://quarto.org/)
+* ### [Quarto](https://quarto.org/)
 
 ePub is mostly HTML/CSS code, if you export your OCR Markdown text to Ppub, you can use [Sigil](https://sigil-ebook.com/sigil/) to fine tune your ePub, like cover picture, ToC, CSS etc.
