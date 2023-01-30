@@ -2,7 +2,7 @@ I have seen a feature request in the issues page for exporting to epub. This can
 
 I use these workflows in Linux, so Windows users may have to adapt a bit.
 
-### Pandoc (pdf/epub) [pandoc](https://pandoc.org/). 
+### [Pandoc](https://pandoc.org/).
 
 Here are some examples:
 
@@ -10,9 +10,9 @@ https://jdhao.github.io/2019/05/30/markdown2pdf_pandoc/
 https://learnbyexample.github.io/customizing-pandoc/  
 https://keleshev.com/my-book-writing-setup/
 
-### **LaTeX** or **ConTeXT** 
+### LaTeX or ConTeXT
 
-[CTAN/markdown package](https://www.ctan.org/pkg/markdown). With this, you can either embed Markdown syntax in your latex files, or embed .md files themself. I don't recommend LaTeX or ConTeXT for epub exporting.
+[CTAN/markdown package](https://www.ctan.org/pkg/markdown). With this, you can either embed Markdown syntax in your latex files, or embed .md files themself. I don't recommend LaTeX or ConTeXT for ePub exporting.
 
 ### [RStudio Desktop](https://posit.co/downloads/). 
 
