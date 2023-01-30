@@ -2,14 +2,16 @@ I have seen a feature request in the issues page for exporting to epub. This can
 
 I use these workflows in Linux, so Windows users may have to adapt a bit.
 
-One option for pdf/epub conversion is [pandoc](https://pandoc.org/). Here are some examples:
+## Pandoc (pdf/epub) [pandoc](https://pandoc.org/). Here are some examples:
 
 https://jdhao.github.io/2019/05/30/markdown2pdf_pandoc/  
 https://learnbyexample.github.io/customizing-pandoc/  
 https://keleshev.com/my-book-writing-setup/
 
-Another option for PDF output is **LaTeX** or **ConTeXT** and the [CTAN/markdown package](https://www.ctan.org/pkg/markdown). With this, you can either embed Markdown syntax in your latex files, or embed .md files themself. I don't recommend LaTeX or ConTeXT for epub exporting.
+## **LaTeX** or **ConTeXT** and the [CTAN/markdown package](https://www.ctan.org/pkg/markdown). With this, you can either embed Markdown syntax in your latex files, or embed .md files themself. I don't recommend LaTeX or ConTeXT for epub exporting.
 
-Yet another option is [RStudio Desktop](https://posit.co/downloads/). This IDE has a nice addon called [bookdown](https://pkgs.rstudio.com/bookdown/) and allows you to export Markdown and r-markdown to pdf/epub.
+## [RStudio Desktop](https://posit.co/downloads/). This IDE has a nice addon called [bookdown](https://pkgs.rstudio.com/bookdown/) and allows you to export Markdown and r-markdown to pdf/epub.
 
-Epub is mostly html/css code, if you export your OCR Markdown text to epub, you can use [Sigil](https://sigil-ebook.com/sigil/) to fine tune your epub, like cover picture, ToC, CSS and so on.
+## [Quarto](https://quarto.org/)
+
+ePub is mostly HTML/CSS code, if you export your OCR Markdown text to Ppub, you can use [Sigil](https://sigil-ebook.com/sigil/) to fine tune your ePub, like cover picture, ToC, CSS etc.
