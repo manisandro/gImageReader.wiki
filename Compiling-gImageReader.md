@@ -64,16 +64,16 @@ If you would like to compile gImageReader from source, follow these steps:
 
 On systems with the musl C library you need to edit CMakeLists.txt and add one line to TARGET_LINK_LIBRARIES:
 
-`TARGET_LINK_LIBRARIES(gimagereader
-    ${TESSERACT_LDFLAGS}
-    ${gimagereader_LIBS}
-    ${SANE_LDFLAGS}
-    ${ddjvuapi_LDFLAGS}
-    ${ENCHANT_LDFLAGS}
-    ${PODOFO_LDFLAGS}
-    -ldl
-    **-lintl**
-)
+`TARGET_LINK_LIBRARIES(gimagereader  
+    ${TESSERACT_LDFLAGS}  
+    ${gimagereader_LIBS}  
+    ${SANE_LDFLAGS}  
+    ${ddjvuapi_LDFLAGS}  
+    ${ENCHANT_LDFLAGS}  
+    ${PODOFO_LDFLAGS}  
+    -ldl  
+    **-lintl**  
+)  
 `
 The linker is expecting some gettext symbols which are present in glibc, but not in musl. 
 
