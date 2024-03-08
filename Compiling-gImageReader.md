@@ -60,6 +60,23 @@ If you would like to compile gImageReader from source, follow these steps:
 
             XDG_DATA_DIRS=$PWD:$XDG_DATA_DIRS ./gimagereader-gtk
 
+7. Note for musl-libc systems:
+
+On systems with the musl C library you need to edit CMakeLists.txt and add one line to TARGET_LINK_LIBRARIES:
+
+`TARGET_LINK_LIBRARIES(gimagereader
+    ${TESSERACT_LDFLAGS}
+    ${gimagereader_LIBS}
+    ${SANE_LDFLAGS}
+    ${ddjvuapi_LDFLAGS}
+    ${ENCHANT_LDFLAGS}
+    ${PODOFO_LDFLAGS}
+    -ldl
+    **-lintl**
+)
+`
+The linker is expecting some gettext symbols which are present in glibc, but not in musl. 
+
 **Windows**
 
 The easiest way to compile gImageReader for Windows is by using the provided [Docker image](https://github.com/manisandro/gImageReader/blob/master/packaging/win32/Dockerfile), performing the following steps from the root directory of the gImageReader source tree:
